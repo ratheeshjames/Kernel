@@ -61,11 +61,11 @@ jobs:
           echo "prerelease=${PRERELEASE}" >> "$GITHUB_OUTPUT"
           echo "Resolved release tag: ${TAG_NAME} (prerelease=${PRERELEASE})"
 
-      - name: Set up JDK 17
+      - name: Set up JDK 21
         uses: actions/setup-java@v6
         with:
           distribution: temurin
-          java-version: "17"
+          java-version: "21"
 
       - name: Set up Android SDK (API 37.0)
         uses: android-actions/setup-android@v4

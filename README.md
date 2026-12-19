@@ -52,7 +52,7 @@ No UI or domain code depends directly on the simulated adapter. To connect a rea
 ## Local Build & Verification
 
 ### Prerequisites
-- JDK 17
+- JDK 21
 - SDK Platform `android-37.0` (API 37) and Build-Tools `37.0.0`
 
 ### Common Commands
