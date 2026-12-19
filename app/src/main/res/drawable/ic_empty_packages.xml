@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Soft circular tonal halo -->
+    <path
+        android:pathData="M48,10 A38,38 0 1,0 48,86 A38,38 0 1,0 48,10 Z"
+        android:fillColor="@color/kernel_illus_backdrop"
+        android:fillAlpha="0.46" />
+
+    <!-- Minimalist isometric package hexagon silhouette -->
+    <path
+        android:pathData="M48,20 L71,33.2 L71,59.8 L48,73 L25,59.8 L25,33.2 Z"
+        android:fillColor="@color/kernel_illus_surface"
+        android:strokeWidth="2.4"
+        android:strokeColor="@color/kernel_illus_primary"
+        android:strokeLineJoin="round" />
+
+    <!-- Left facet subtle tint -->
+    <path
+        android:pathData="M25,33.2 L48,46.5 L48,73 L25,59.8 Z"
+        android:fillColor="@color/kernel_illus_backdrop"
+        android:fillAlpha="0.34" />
+
+    <!-- Inner structural ribs -->
+    <path
+        android:pathData="M25,33.2 L48,46.5 L71,33.2 M48,46.5 L48,73"
+        android:strokeWidth="2.1"
+        android:strokeColor="@color/kernel_illus_primary"
+        android:strokeAlpha="0.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Lid ribbon line -->
+    <path
+        android:pathData="M36.5,26.6 L59.5,39.9"
+        android:strokeWidth="2.6"
+        android:strokeColor="@color/kernel_illus_accent"
+        android:strokeLineCap="round" />
+
+    <!-- Subtle modular wheel node badge -->
+    <path
+        android:pathData="M71,53 A8.5,8.5 0 1,0 71,70 A8.5,8.5 0 1,0 71,53 Z"
+        android:fillColor="@color/kernel_illus_accent"
+        android:strokeWidth="2"
+        android:strokeColor="@color/kernel_illus_surface" />
+    <path
+        android:pathData="M71,58.5 A3,3 0 1,0 71,64.5 A3,3 0 1,0 71,58.5 Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.9" />
+
+</vector>

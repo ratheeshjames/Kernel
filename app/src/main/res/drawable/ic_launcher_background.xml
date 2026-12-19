@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Base diagonal saturated sweep: Deep Midnight Cyan -> Vivid Cerulean -> Luminous Mint-Teal -->
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108">
+                <item
+                    android:offset="0.0"
+                    android:color="#FF0A2540" />
+                <item
+                    android:offset="0.52"
+                    android:color="#FF146C94" />
+                <item
+                    android:offset="1.0"
+                    android:color="#FF11999E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upper-left off-center radial luminous highlight for soft optical depth -->
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="30"
+                android:centerY="26"
+                android:gradientRadius="68">
+                <item
+                    android:offset="0.0"
+                    android:color="#4D5EEAD4" />
+                <item
+                    android:offset="0.45"
+                    android:color="#1F38BDF8" />
+                <item
+                    android:offset="1.0"
+                    android:color="#000A2540" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle balancing lower-right ambient refraction glow -->
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="84"
+                android:centerY="84"
+                android:gradientRadius="56">
+                <item
+                    android:offset="0.0"
+                    android:color="#3838BDF8" />
+                <item
+                    android:offset="0.55"
+                    android:color="#1411999E" />
+                <item
+                    android:offset="1.0"
+                    android:color="#000A2540" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>

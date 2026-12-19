@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Layer 1 (back): gently angled frosted squircle pane inside the 66dp safe zone -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-8">
+        <path
+            android:pathData="M43,32 L65,32 C71.08,32 76,36.92 76,43 L76,65 C76,71.08 71.08,76 65,76 L43,76 C36.92,76 32,71.08 32,65 L32,43 C32,36.92 36.92,32 43,32 Z"
+            android:fillAlpha="0.33"
+            android:strokeWidth="1.2"
+            android:strokeAlpha="0.38">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="32"
+                    android:startY="32"
+                    android:endX="76"
+                    android:endY="76">
+                    <item
+                        android:offset="0.0"
+                        android:color="#FFE0F2FE" />
+                    <item
+                        android:offset="0.52"
+                        android:color="#FFBAE6FD" />
+                    <item
+                        android:offset="1.0"
+                        android:color="#FFC4B5FD" />
+                </gradient>
+            </aapt:attr>
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="32"
+                    android:startY="32"
+                    android:endX="76"
+                    android:endY="76">
+                    <item
+                        android:offset="0.0"
+                        android:color="#FFFFFFFF" />
+                    <item
+                        android:offset="0.55"
+                        android:color="#FFA5F3FC" />
+                    <item
+                        android:offset="1.0"
+                        android:color="#FFC4B5FD" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Delicate upper-left frosted specular sheen across rear glass pane -->
+        <path
+            android:pathData="M43,33.2 L65,33.2 C69.9,33.2 73.9,36.8 74.6,41.5 C64,43.5 47,48.5 34.4,57.5 L33.2,43 C33.2,37.6 37.6,33.2 43,33.2 Z"
+            android:fillAlpha="0.16">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="34"
+                    android:startY="33"
+                    android:endX="58"
+                    android:endY="56">
+                    <item
+                        android:offset="0.0"
+                        android:color="#FFFFFFFF" />
+                    <item
+                        android:offset="1.0"
+                        android:color="#00E0F2FE" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Layer 2 (middle): rounded translucent chevron prompt bracket (>) -->
+    <path
+        android:pathData="M38.5,38.5 L54.5,50.5 L38.5,62.5"
+        android:strokeWidth="8.2"
+        android:strokeAlpha="0.76"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="36"
+                android:startY="35"
+                android:endX="57"
+                android:endY="66">
+                <item
+                    android:offset="0.0"
+                    android:color="#FFFBBF24" />
+                <item
+                    android:offset="0.30"
+                    android:color="#FFFDE047" />
+                <item
+                    android:offset="0.72"
+                    android:color="#FF7DD3FC" />
+                <item
+                    android:offset="1.0"
+                    android:color="#FF38BDF8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp translucent inner rim highlight along the chevron spine -->
+    <path
+        android:pathData="M38.5,36.8 L52.6,47.4"
+        android:strokeWidth="1.25"
+        android:strokeAlpha="0.42"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="36"
+                android:endX="53"
+                android:endY="48">
+                <item
+                    android:offset="0.0"
+                    android:color="#FFFFFFFF" />
+                <item
+                    android:offset="1.0"
+                    android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 3 (front): compact rounded pill cursor bar with soft inner glow stroke -->
+    <path
+        android:pathData="M58.5,62.5 L69.5,62.5 C71.43,62.5 73,64.07 73,66 C73,67.93 71.43,69.5 69.5,69.5 L58.5,69.5 C56.57,69.5 55,67.93 55,66 C55,64.07 56.57,62.5 58.5,62.5 Z"
+        android:fillAlpha="0.90"
+        android:strokeWidth="1.0"
+        android:strokeAlpha="0.65"
+        android:strokeColor="#FFFFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="55"
+                android:startY="62"
+                android:endX="73"
+                android:endY="70">
+                <item
+                    android:offset="0.0"
+                    android:color="#FFFFFFFF" />
+                <item
+                    android:offset="1.0"
+                    android:color="#FFE0F2FE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Squircle badge centered at (54,54), size 60x60 (r<=30 from center inside 33dp safe circle) -->
+    <path android:pathData="M39,24 L69,24 C77.28,24 84,30.72 84,39 L84,69 C84,77.28 77.28,84 69,84 L39,84 C30.72,84 24,77.28 24,69 L24,39 C24,30.72 30.72,24 39,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="24"
+                android:startY="24"
+                android:endX="84"
+                android:endY="84">
+                <item
+                    android:offset="0.0"
+                    android:color="#FF0A2540" />
+                <item
+                    android:offset="0.52"
+                    android:color="#FF146C94" />
+                <item
+                    android:offset="1.0"
+                    android:color="#FF11999E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft optical inner glow -->
+    <path android:pathData="M39,24 L69,24 C77.28,24 84,30.72 84,39 L84,69 C84,77.28 77.28,84 69,84 L39,84 C30.72,84 24,77.28 24,69 L24,39 C24,30.72 30.72,24 39,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="36"
+                android:centerY="34"
+                android:gradientRadius="44">
+                <item
+                    android:offset="0.0"
+                    android:color="#405EEAD4" />
+                <item
+                    android:offset="1.0"
+                    android:color="#000A2540" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner frosted angled squircle pane -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-8">
+        <path
+            android:pathData="M45,36 L63,36 C67.97,36 72,40.03 72,45 L72,63 C72,67.97 67.97,72 63,72 L45,72 C40.03,72 36,67.97 36,63 L36,45 C36,40.03 40.03,36 45,36 Z"
+            android:fillAlpha="0.30"
+            android:strokeWidth="1.0"
+            android:strokeAlpha="0.36"
+            android:strokeColor="#FFFFFFFF">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="36"
+                    android:startY="36"
+                    android:endX="72"
+                    android:endY="72">
+                    <item
+                        android:offset="0.0"
+                        android:color="#FFE0F2FE" />
+                    <item
+                        android:offset="1.0"
+                        android:color="#FFC4B5FD" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Smooth rounded chevron (>) -->
+    <path
+        android:pathData="M41.5,42 L54,51.5 L41.5,61"
+        android:strokeWidth="6.8"
+        android:strokeAlpha="0.86"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="39"
+                android:startY="39"
+                android:endX="56"
+                android:endY="64">
+                <item
+                    android:offset="0.0"
+                    android:color="#FFFBBF24" />
+                <item
+                    android:offset="0.35"
+                    android:color="#FFFDE047" />
+                <item
+                    android:offset="1.0"
+                    android:color="#FF38BDF8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Compact pearl-white pill cursor bar -->
+    <path
+        android:pathData="M57,60.5 L66,60.5 C67.66,60.5 69,61.84 69,63.5 C69,65.16 67.66,66.5 66,66.5 L57,66.5 C55.34,66.5 54,65.16 54,63.5 C54,61.84 55.34,60.5 57,60.5 Z"
+        android:fillAlpha="0.94"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#FFFFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="60"
+                android:endX="69"
+                android:endY="67">
+                <item
+                    android:offset="0.0"
+                    android:color="#FFFFFFFF" />
+                <item
+                    android:offset="1.0"
+                    android:color="#FFE0F2FE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>

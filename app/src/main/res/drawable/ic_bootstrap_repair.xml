@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Soft amber-tinted diagnostic halo -->
+    <path
+        android:pathData="M48,10 A38,38 0 1,0 48,86 A38,38 0 1,0 48,10 Z"
+        android:fillColor="@color/kernel_illus_warn_bg"
+        android:fillAlpha="0.72" />
+
+    <!-- Minimalist sandbox shield card -->
+    <path
+        android:pathData="M48,19 L72,28 L72,49 C72,62.5 61.5,72.2 48,77 C34.5,72.2 24,62.5 24,49 L24,28 Z"
+        android:fillColor="@color/kernel_illus_surface"
+        android:strokeWidth="2.4"
+        android:strokeColor="@color/kernel_illus_primary"
+        android:strokeLineJoin="round" />
+
+    <!-- Inner verification arc -->
+    <path
+        android:pathData="M48,33 A14,14 0 1,1 35.8,54"
+        android:strokeWidth="3.0"
+        android:strokeColor="@color/kernel_illus_warn_stroke"
+        android:strokeLineCap="round" />
+
+    <!-- Arc arrow tip -->
+    <path
+        android:pathData="M44,29 L48.5,33 L44,37"
+        android:strokeWidth="2.8"
+        android:strokeColor="@color/kernel_illus_warn_stroke"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Minimal center diagnostic pulse dot -->
+    <path
+        android:pathData="M48,43 A4.2,4.2 0 1,0 48,51.4 A4.2,4.2 0 1,0 48,43 Z"
+        android:fillColor="@color/kernel_illus_accent" />
+
+</vector>

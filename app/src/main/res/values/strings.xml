@@ -1,0 +1,305 @@
+<resources>
+    <string name="app_name">Kernel</string>
+    <string name="kernel_wordmark">Kernel</string>
+    <string name="kernel_tagline">Offline Python IDE &amp; Interactive Terminal</string>
+    <string name="kernel_runtime_ready">Runtime bootstrap ready</string>
+    <string name="kernel_runtime_badge_description">Indicates the local runtime environment scaffold is initialized and ready</string>
+
+    <!-- Primary bottom navigation destinations -->
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_packages">Packages</string>
+
+    <!-- Secondary drawer destinations -->
+    <string name="drawer_section_tools">Tools</string>
+    <string name="drawer_debug_inspector">Debug Inspector</string>
+    <string name="drawer_captured_plots">Captured Plots</string>
+    <string name="drawer_backup_export">Backup &amp; Export</string>
+    <string name="drawer_backup_subtitle">.zip manifest</string>
+    <string name="drawer_preferences">Preferences</string>
+    <string name="drawer_open_tabs">Open Tabs</string>
+    <string name="drawer_sandbox_path">/home/projects</string>
+    <string name="drawer_runtime_card_label">Runtime Status</string>
+    <string name="drawer_runtime_ready">Ready</string>
+    <string name="drawer_runtime_ready_detail">Python 3.12 · Offline sandbox</string>
+    <string name="drawer_runtime_starting">Starting</string>
+    <string name="drawer_runtime_starting_detail">Preparing local interpreter</string>
+    <string name="drawer_runtime_repair">Repair Needed</string>
+    <string name="drawer_runtime_repair_detail">Verify sandbox integrity</string>
+    <string name="drawer_open_tabs_cd">%1$d open tabs</string>
+    <string name="drawer_sandbox_badge_cd">Offline workspace root at /home/projects</string>
+
+    <!-- Floating SearchBar -->
+    <string name="search_hint_default">Search files, symbols, packages</string>
+    <string name="search_hint_workspace">Search workspace files</string>
+    <string name="search_hint_editor">Search symbols and lines</string>
+    <string name="search_hint_terminal">Search command history</string>
+    <string name="search_hint_packages">Search offline packages</string>
+    <string name="search_menu_cd">Open navigation drawer</string>
+    <string name="search_back_cd">Close search</string>
+    <string name="search_clear_cd">Clear search query</string>
+    <string name="search_profile_cd">Open profile and runtime switcher</string>
+    <string name="search_recent_title">Recent</string>
+    <string name="search_clear_recent">Clear</string>
+    <string name="search_empty_title">Find anything offline</string>
+    <string name="search_empty_caption">Filter local files, symbols, terminal logs, and installed wheels.</string>
+    <string name="search_query_results_title">Results for &quot;%1$s&quot;</string>
+    <string name="search_query_results_caption">Indexed workspace search arrives with the file engine.</string>
+    <string name="search_profile_monogram">K</string>
+
+    <!-- Primary placeholder fallbacks -->
+    <string name="placeholder_workspace_title">Workspace</string>
+    <string name="placeholder_workspace_caption">Your offline project folders and scripts will appear here.</string>
+    <string name="placeholder_editor_title">Editor</string>
+    <string name="placeholder_editor_caption">Open a Python file from Workspace to begin writing with syntax highlighting.</string>
+    <string name="placeholder_terminal_title">Terminal</string>
+    <string name="placeholder_terminal_caption">Run scripts, inspect output, and interact with the local shell here.</string>
+    <string name="placeholder_packages_title">Packages</string>
+    <string name="placeholder_packages_caption">Manage cached wheels and pure-Python libraries offline.</string>
+
+    <!-- Speed Dial FAB -->
+    <string name="fab_speed_dial_open_cd">Open quick actions</string>
+    <string name="fab_speed_dial_close_cd">Close quick actions</string>
+    <string name="fab_action_new_script">New Script</string>
+    <string name="fab_action_new_folder">New Folder</string>
+    <string name="fab_action_launch_repl">Launch REPL</string>
+    <string name="fab_action_install_package">Install Package</string>
+    <string name="fab_action_import_backup">Import Backup</string>
+
+    <!-- Workspace Screen -->
+    <string name="workspace_sort_name">Name</string>
+    <string name="workspace_sort_modified">Modified</string>
+    <string name="workspace_sort_size">Size</string>
+    <string name="workspace_sort_type">Type</string>
+    <string name="workspace_show_hidden">Hidden Files</string>
+    <string name="workspace_empty_title">Start a local project</string>
+    <string name="workspace_empty_caption">Files live privately inside the offline sandbox at /home/projects.</string>
+    <string name="workspace_create_starter">Create Starter Project</string>
+    <string name="workspace_node_more_cd">More actions for %1$s</string>
+    <string name="workspace_menu_open">Open</string>
+    <string name="workspace_menu_rename">Rename</string>
+    <string name="workspace_menu_duplicate">Duplicate</string>
+    <string name="workspace_menu_export">Export</string>
+    <string name="workspace_menu_delete">Delete</string>
+    <string name="workspace_folder_subtitle">Folder · %1$s</string>
+    <string name="workspace_file_subtitle">%1$s · %2$s</string>
+    <string name="workspace_starter_created">Created starter project with main.py</string>
+    <string name="workspace_script_created">Created %1$s</string>
+    <string name="workspace_folder_created">Created folder %1$s</string>
+    <string name="workspace_node_deleted">Removed %1$s</string>
+    <string name="workspace_node_renamed">Renamed to %1$s</string>
+    <string name="workspace_node_duplicated">Duplicated %1$s</string>
+    <string name="workspace_node_action_soon">%1$s for %2$s</string>
+
+    <!-- Editor Screen -->
+    <string name="editor_empty_title">No open tabs</string>
+    <string name="editor_empty_caption">Select a script from Workspace or create a starter file to start editing.</string>
+    <string name="editor_open_workspace">Browse Workspace</string>
+    <string name="editor_tab_close_cd">Close %1$s</string>
+    <string name="editor_tab_dirty_cd">Unsaved changes</string>
+    <string name="editor_word_wrap">Wrap</string>
+    <string name="editor_mode_edit">Edit</string>
+    <string name="editor_mode_inspect">Inspect</string>
+    <string name="editor_run">Run</string>
+    <string name="editor_debug">Debug</string>
+    <string name="editor_breakpoint_cd">Toggle breakpoint on line %1$d</string>
+    <string name="editor_lines_count">%1$d lines</string>
+    <string name="editor_code_placeholder">Write Python code here…</string>
+    <string name="editor_run_dispatched">Running %1$s in Terminal</string>
+    <string name="editor_debug_dispatched">Debugging %1$s (paused on breakpoint)</string>
+    <string name="editor_breakpoint_toggled_on">Breakpoint set at line %1$d</string>
+    <string name="editor_breakpoint_toggled_off">Breakpoint cleared at line %1$d</string>
+    <string name="editor_tab_saved_closed">Saved and closed %1$s</string>
+
+    <!-- Terminal Screen -->
+    <string name="terminal_status_idle">Idle</string>
+    <string name="terminal_status_starting">Starting</string>
+    <string name="terminal_status_running">Running</string>
+    <string name="terminal_status_paused">Paused</string>
+    <string name="terminal_status_stopping">Stopping</string>
+    <string name="terminal_status_exited">Exited</string>
+    <string name="terminal_status_failed">Failed</string>
+    <string name="terminal_mode_script">SCRIPT</string>
+    <string name="terminal_mode_repl">REPL</string>
+    <string name="terminal_mode_shell">SHELL</string>
+    <string name="terminal_mode_debug">DEBUG</string>
+    <string name="terminal_mode_pip">PIP</string>
+    <string name="terminal_signal_sigint">SIGINT</string>
+    <string name="terminal_signal_sigkill">SIGKILL</string>
+    <string name="terminal_signal_eof">EOF</string>
+    <string name="terminal_action_clear">Clear</string>
+    <string name="terminal_action_new_repl">New REPL</string>
+    <string name="terminal_open_debug_inspector">Inspect Breakpoint</string>
+    <string name="terminal_stdin_placeholder">Send input or command…</string>
+    <string name="terminal_stdin_send_cd">Send input</string>
+    <string name="terminal_empty_title">Ready for output</string>
+    <string name="terminal_empty_caption">Run a script or type an expression below to start interacting.</string>
+    <string name="terminal_signal_sent">Sent %1$s to %2$s</string>
+    <string name="terminal_repl_created">Opened new REPL session</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_presets_title">Curated Environments</string>
+    <string name="packages_installed_title">Installed Packages</string>
+    <string name="packages_install_preset">Install</string>
+    <string name="packages_preset_count">%1$d packages</string>
+    <string name="packages_wheel_pure">Pure</string>
+    <string name="packages_wheel_native">Native</string>
+    <string name="packages_wheel_local">Local</string>
+    <string name="packages_deps_subtitle">v%1$s · %2$d deps</string>
+    <string name="packages_pinned_suffix">Pinned</string>
+    <string name="packages_more_cd">More actions for %1$s</string>
+    <string name="packages_menu_upgrade">Upgrade</string>
+    <string name="packages_menu_pin">Pin Version</string>
+    <string name="packages_menu_unpin">Unpin Version</string>
+    <string name="packages_menu_uninstall">Uninstall</string>
+    <string name="packages_empty_title">No packages installed</string>
+    <string name="packages_empty_caption">Choose a curated environment above or install a local wheel offline.</string>
+    <string name="packages_preset_installed">Queued %1$s preset</string>
+    <string name="packages_uninstalled">Removed %1$s</string>
+    <string name="packages_pin_updated">%1$s pin state updated</string>
+    <string name="packages_upgrade_queued">Upgrade queued for %1$s</string>
+
+    <!-- Profile Switcher Sheet -->
+    <string name="profile_local_sandbox">Local Sandbox</string>
+    <string name="profile_section_workspace">Workspace &amp; Portability</string>
+    <string name="profile_switch_root">Switch Project Root</string>
+    <string name="profile_export_workspace">Export Workspace</string>
+    <string name="profile_export_subtitle">.zip + manifest</string>
+    <string name="profile_import_workspace">Import Workspace</string>
+    <string name="profile_import_subtitle">.zip archive</string>
+    <string name="profile_section_tools">Tools &amp; Diagnostics</string>
+    <string name="profile_captured_plots">Captured Plots</string>
+    <string name="profile_debug_inspector">Debug Inspector</string>
+    <string name="profile_package_index">Package Index Settings</string>
+    <string name="profile_repair_runtime">Repair Runtime Environment</string>
+    <string name="profile_editor_preferences">Preferences</string>
+    <string name="profile_about_kernel">About Kernel</string>
+    <string name="profile_root_switched">Active root set to %1$s</string>
+    <string name="profile_export_queued">Workspace export prepared (.zip + manifest)</string>
+
+    <!-- Plot Viewer Sheet -->
+    <string name="plot_viewer_title">Captured Plots</string>
+    <string name="plot_viewer_empty_title">No plots captured yet</string>
+    <string name="plot_viewer_empty_caption">Render charts using headless output to inspect PNG or SVG graphics inline without a display server.</string>
+    <string name="plot_reset_zoom">Reset Zoom</string>
+    <string name="plot_reset_zoom_cd">Reset plot zoom and pan to fit viewport</string>
+    <string name="plot_viewport_cd">Interactive plot preview for %1$s. Pinch to zoom and drag to pan.</string>
+    <string name="plot_save_copy">Save Copy</string>
+    <string name="plot_share">Share</string>
+    <string name="plot_saved_toast">Saved copy of %1$s</string>
+    <string name="plot_shared_toast">Share sheet prepared for %1$s</string>
+    <string name="plot_metadata_format">%1$s · %2$s · %3$s</string>
+
+    <!-- Debug Inspector Sheet -->
+    <string name="debug_title">Debug Inspector</string>
+    <string name="debug_continue">Continue</string>
+    <string name="debug_step_over">Step Over</string>
+    <string name="debug_step_in">Step In</string>
+    <string name="debug_stop">Stop</string>
+    <string name="debug_call_stack">Call Stack</string>
+    <string name="debug_variables">Variable Watches</string>
+    <string name="debug_scope_local">Local</string>
+    <string name="debug_scope_global">Global</string>
+    <string name="debug_empty_stack">No active breakpoint frames.</string>
+    <string name="debug_empty_variables">No variables in this scope.</string>
+    <string name="debug_expand_value">Show Full</string>
+    <string name="debug_collapse_value">Collapse</string>
+    <string name="debug_error_banner_label">Last Diagnostic</string>
+    <string name="debug_action_sent">Debugger command: %1$s</string>
+
+    <!-- Preferences Sheet -->
+    <string name="prefs_title">Preferences</string>
+    <string name="prefs_section_editor">Editor</string>
+    <string name="prefs_indent_spaces">Indent Spaces</string>
+    <string name="prefs_use_tabs">Use Tabs</string>
+    <string name="prefs_font_size">Font Size</string>
+    <string name="prefs_font_size_value">%1$d pt</string>
+    <string name="prefs_theme">Editor Theme</string>
+    <string name="prefs_theme_one_dark">one-dark</string>
+    <string name="prefs_theme_light_studio">light-studio</string>
+    <string name="prefs_theme_dark_studio">dark-studio</string>
+    <string name="prefs_font_family">Font Family</string>
+    <string name="prefs_font_jetbrains">jetbrains-mono</string>
+    <string name="prefs_font_system_mono">system-mono</string>
+    <string name="prefs_line_numbers">Line Numbers</string>
+    <string name="prefs_word_wrap">Word Wrap</string>
+    <string name="prefs_section_terminal">Terminal</string>
+    <string name="prefs_scrollback">Max Scrollback Lines</string>
+    <string name="prefs_scrollback_value">%1$s lines</string>
+    <string name="prefs_section_workspace">Workspace</string>
+    <string name="prefs_default_sort">Default Sort</string>
+    <string name="prefs_show_hidden">Show Hidden Files</string>
+    <string name="prefs_done">Done</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_create_script_title">New Script</string>
+    <string name="dialog_create_folder_title">New Folder</string>
+    <string name="dialog_rename_title">Rename Item</string>
+    <string name="dialog_name_label">Name</string>
+    <string name="dialog_create_action">Create</string>
+    <string name="dialog_rename_action">Rename</string>
+    <string name="dialog_err_empty">Name cannot be empty.</string>
+    <string name="dialog_err_length">Name must be 255 characters or fewer.</string>
+    <string name="dialog_err_reserved">Name cannot be &quot;.&quot; or &quot;..&quot;.</string>
+    <string name="dialog_err_chars">Name cannot contain forward slash, backslash, or null bytes.</string>
+    <string name="dialog_err_duplicate">An item with this name already exists here.</string>
+
+    <string name="dialog_delete_title">Delete Item?</string>
+    <string name="dialog_delete_body">&quot;%1$s&quot; will be removed from the local workspace sandbox.</string>
+    <string name="dialog_delete_confirm">Delete</string>
+
+    <string name="dialog_unsaved_title">Unsaved Changes</string>
+    <string name="dialog_unsaved_body">&quot;%1$s&quot; has unsaved edits. Choose how to close this tab.</string>
+    <string name="dialog_unsaved_save_close">Save &amp; Close</string>
+    <string name="dialog_unsaved_discard">Discard Changes</string>
+
+    <string name="dialog_repair_title">Runtime Repair Needed</string>
+    <string name="dialog_repair_body">A sandbox artifact check reported an issue. Run repair to verify symlinks and restore missing runtime files without touching your projects.</string>
+    <string name="dialog_repair_action">Repair Runtime</string>
+    <string name="dialog_repair_started">Runtime repair completed cleanly</string>
+
+    <string name="dialog_archive_err_title">Import Validation Failed</string>
+    <string name="dialog_archive_err_body">The selected archive could not be verified. Your existing workspace stayed completely untouched.</string>
+    <string name="dialog_archive_err_ok">Close</string>
+
+    <string name="dialog_pkg_title">Install Package</string>
+    <string name="dialog_pkg_name_label">Normalized Name</string>
+    <string name="dialog_pkg_pin_label">Version Pin (optional)</string>
+    <string name="dialog_pkg_pin_hint">e.g. 1.26.4</string>
+    <string name="dialog_pkg_command_label">Command Preview</string>
+    <string name="dialog_pkg_native_notice">Native C-extension detected. Routing install through --extra-index-url with fallback guidance if glibc ABI differs from the device runtime.</string>
+    <string name="dialog_pkg_install_action">Install</string>
+    <string name="dialog_pkg_queued">Queued %1$s</string>
+
+    <string name="dialog_about_title">About Kernel</string>
+    <string name="dialog_about_version">Version 1.0</string>
+    <string name="dialog_about_body">Self-contained offline Python IDE and interactive terminal running inside a private local workspace sandbox with zero external accounts required.</string>
+    <string name="dialog_about_ok">Close</string>
+
+    <!-- Shell feedback messages -->
+    <string name="shell_search_submitted">Search ready for &quot;%1$s&quot;</string>
+    <string name="shell_package_index_updated">Package index configured for offline wheel routing</string>
+
+    <!-- Online package lookup & auto-install -->
+    <string name="packages_online_placeholder">Install any PyPI library (e.g. beautifulsoup4)…</string>
+    <string name="packages_online_lookup_action">Find</string>
+    <string name="packages_online_install_now">Install</string>
+    <string name="packages_online_installed_badge">Installed</string>
+    <string name="packages_online_searching">Looking up package metadata…</string>
+    <string name="packages_online_deps_count">%1$d deps</string>
+    <string name="packages_req_banner_title">Missing project requirements</string>
+    <string name="packages_req_install_all">Install All</string>
+
+    <!-- Interactive tkinter GUI sheet -->
+    <string name="terminal_open_gui_window">Open GUI Window</string>
+    <string name="tk_sheet_title">GUI Window Preview</string>
+    <string name="tk_status_active">Interactive Tk</string>
+    <string name="tk_entry_hint">Enter text…</string>
+    <string name="tk_messagebox_ok">OK</string>
+    <string name="tk_hide_to_terminal">Keep Running</string>
+    <string name="tk_close_window">Close Window</string>
+    <string name="tk_close_window_cd">Close tkinter window and end script</string>
+</resources>

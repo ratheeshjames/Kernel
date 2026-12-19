@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Minimal single-color flat chevron silhouette centered inside the 66dp safe zone -->
+    <path
+        android:pathData="M38.5,38.5 L54.5,50.5 L38.5,62.5"
+        android:strokeWidth="8.2"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Minimal single-color pill cursor silhouette -->
+    <path
+        android:pathData="M58.5,62.5 L69.5,62.5 C71.43,62.5 73,64.07 73,66 C73,67.93 71.43,69.5 69.5,69.5 L58.5,69.5 C56.57,69.5 55,67.93 55,66 C55,64.07 56.57,62.5 58.5,62.5 Z"
+        android:fillColor="#FF000000" />
+
+</vector>

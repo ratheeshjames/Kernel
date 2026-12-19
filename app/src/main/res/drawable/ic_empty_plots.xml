@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Soft circular tonal halo -->
+    <path
+        android:pathData="M48,10 A38,38 0 1,0 48,86 A38,38 0 1,0 48,10 Z"
+        android:fillColor="@color/kernel_illus_backdrop"
+        android:fillAlpha="0.46" />
+
+    <!-- Rounded chart card -->
+    <path
+        android:pathData="M24,23 L72,23 C75.87,23 79,26.13 79,30 L79,66 C79,69.87 75.87,73 72,73 L24,73 C20.13,73 17,69.87 17,66 L17,30 C17,26.13 20.13,23 24,23 Z"
+        android:fillColor="@color/kernel_illus_surface"
+        android:strokeWidth="2.3"
+        android:strokeColor="@color/kernel_illus_primary" />
+
+    <!-- Subtle horizontal grid ticks -->
+    <path
+        android:pathData="M26,38 L70,38 M26,50 L70,50 M26,62 L70,62"
+        android:strokeWidth="1.4"
+        android:strokeColor="@color/kernel_illus_subtle"
+        android:strokeAlpha="0.32"
+        android:strokeLineCap="round" />
+
+    <!-- Soft translucent area under curve -->
+    <path
+        android:pathData="M26,62 C33,61 36,47 44,49 C52,51 56,35 70,33 L70,62 Z"
+        android:fillColor="@color/kernel_illus_accent"
+        android:fillAlpha="0.16" />
+
+    <!-- Smooth rising line curve -->
+    <path
+        android:pathData="M26,62 C33,61 36,47 44,49 C52,51 56,35 70,33"
+        android:strokeWidth="3.0"
+        android:strokeColor="@color/kernel_illus_accent"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Data point nodes -->
+    <path
+        android:pathData="M26,58.8 A3.2,3.2 0 1,0 26,65.2 A3.2,3.2 0 1,0 26,58.8 Z"
+        android:fillColor="@color/kernel_illus_surface"
+        android:strokeWidth="2.2"
+        android:strokeColor="@color/kernel_illus_primary" />
+    <path
+        android:pathData="M44,45.8 A3.2,3.2 0 1,0 44,52.2 A3.2,3.2 0 1,0 44,45.8 Z"
+        android:fillColor="@color/kernel_illus_surface"
+        android:strokeWidth="2.2"
+        android:strokeColor="@color/kernel_illus_primary" />
+    <path
+        android:pathData="M70,29.5 A3.5,3.5 0 1,0 70,36.5 A3.5,3.5 0 1,0 70,29.5 Z"
+        android:fillColor="@color/kernel_illus_accent" />
+
+</vector>

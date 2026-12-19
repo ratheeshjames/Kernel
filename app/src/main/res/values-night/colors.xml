@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kernel_splash_bg">#FF101417</color>
+    <color name="kernel_illus_backdrop">#FF1E3A4A</color>
+    <color name="kernel_illus_surface">#FF252C32</color>
+    <color name="kernel_illus_primary">#FF8ED0EE</color>
+    <color name="kernel_illus_accent">#FF5EEAD4</color>
+    <color name="kernel_illus_subtle">#FF5C7484</color>
+    <color name="kernel_illus_warn_bg">#FF422F15</color>
+    <color name="kernel_illus_warn_stroke">#FFFBBF24</color>
+</resources>
